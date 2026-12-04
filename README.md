@@ -9,3 +9,6 @@ Versão pública: nomes, contatos e comentários livres substituídos por códig
 - Fonte: export do Supabase de 30/11/2026
 
 Página única, sem servidor e sem dependências externas.
+
+**Prévia temporária:** publicada para conferir os códigos desta versão; será
+removida do ar depois da conferência. `robots.txt` bloqueia indexação.
